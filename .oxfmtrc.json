@@ -1,0 +1,127 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": false,
+  "singleQuote": true,
+  "quoteProps": "as-needed",
+  "jsxSingleQuote": false,
+  "trailingComma": "es5",
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  "insertFinalNewline": true,
+  "proseWrap": "preserve",
+  "htmlWhitespaceSensitivity": "css",
+  "vueIndentScriptAndStyle": false,
+  "singleAttributePerLine": false,
+  "experimentalSortImports": {
+    "order": "asc",
+    "ignoreCase": true,
+    "newlinesBetween": true,
+    "partitionByNewline": false,
+    "sortSideEffects": false,
+    "internalPattern": [
+      "~/",
+      "@/",
+      "#app",
+      "#build",
+      "#components",
+      "#imports"
+    ],
+    "groups": [
+      "vue-core",
+      "nuxt-core",
+      "type-import",
+      ["value-builtin", "value-external"],
+      "ui",
+      "composables",
+      "utils",
+      "type-internal",
+      "value-internal",
+      ["type-parent", "type-sibling", "type-index"],
+      ["value-parent", "value-sibling", "value-index"],
+      "components",
+      "side-effect",
+      "style",
+      "unknown"
+    ],
+    "customGroups": [
+      {
+        "groupName": "vue-core",
+        "elementNamePattern": ["vue", "vue-router", "pinia", "@vue/"]
+      },
+      {
+        "groupName": "nuxt-core",
+        "elementNamePattern": ["nuxt", "@nuxt/", "nitro", "#app", "#build"]
+      },
+      {
+        "groupName": "ui",
+        "elementNamePattern": ["@vueuse/", "@nuxtjs/", "vee-validate"]
+      },
+      {
+        "groupName": "composables",
+        "elementNamePattern": [
+          "#components",
+          "~/composables",
+          "@/composables",
+          "#composables"
+        ]
+      },
+      {
+        "groupName": "utils",
+        "elementNamePattern": ["~/utils", "@/utils", "#utils"]
+      },
+      {
+        "groupName": "components",
+        "elementNamePattern": ["~/components", "@/components", "#components"]
+      }
+    ]
+  },
+  "experimentalTailwindcss": {
+    "attributes": ["class", "className", ":class", "v-bind:class"],
+    "functions": ["clsx", "cn", "cva", "tw", "twMerge", "twJoin", "classNames"],
+    "preserveDuplicates": false,
+    "preserveWhitespace": false
+  },
+  "overrides": [
+    {
+      "files": ["*.json", "*.jsonc"],
+      "options": {
+        "printWidth": 80,
+        "tabWidth": 2,
+        "trailingComma": "none"
+      }
+    },
+    {
+      "files": ["*.md"],
+      "options": {
+        "printWidth": 80,
+        "proseWrap": "always"
+      }
+    },
+    {
+      "files": ["package.json"],
+      "options": {
+        "experimentalSortPackageJson": {
+          "sortScripts": true
+        }
+      }
+    }
+  ],
+  "ignorePatterns": [
+    "node_modules",
+    "dist",
+    ".nuxt",
+    ".output",
+    ".nitro",
+    "coverage",
+    "*.min.js",
+    "*.min.css",
+    "public/",
+    ".turbo",
+    ".cache"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "vue",
+    "typescript",
+    "unicorn",
+    "import",
+    "promise",
+    "node",
+    "jsx-a11y"
+  ],
+  "env": {
+    "browser": true,
+    "node": true,
+    "es2024": true
+  },
+  "globals": {
+    "$fetch": "readonly",
+    "useNuxtApp": "readonly",
+    "useRuntimeConfig": "readonly",
+    "useRoute": "readonly",
+    "useRouter": "readonly",
+    "navigateTo": "readonly",
+    "abortNavigation": "readonly",
+    "definePageMeta": "readonly",
+    "defineNuxtComponent": "readonly",
+    "defineNuxtPlugin": "readonly",
+    "defineNuxtRouteMiddleware": "readonly",
+    "useHead": "readonly",
+    "useSeoMeta": "readonly",
+    "useAsyncData": "readonly",
+    "useLazyAsyncData": "readonly",
+    "useFetch": "readonly",
+    "useLazyFetch": "readonly",
+    "useRequestHeaders": "readonly",
+    "useRequestEvent": "readonly",
+    "useRequestURL": "readonly",
+    "useCookie": "readonly",
+    "useState": "readonly",
+    "ref": "readonly",
+    "reactive": "readonly",
+    "computed": "readonly",
+    "watch": "readonly",
+    "watchEffect": "readonly",
+    "onMounted": "readonly",
+    "onBeforeMount": "readonly",
+    "onUnmounted": "readonly",
+    "onBeforeUnmount": "readonly",
+    "onUpdated": "readonly",
+    "onBeforeUpdate": "readonly",
+    "defineProps": "readonly",
+    "defineEmits": "readonly",
+    "defineExpose": "readonly",
+    "withDefaults": "readonly",
+    "defineOptions": "readonly",
+    "defineSlots": "readonly",
+    "defineModel": "readonly",
+    "nextTick": "readonly",
+    "inject": "readonly",
+    "provide": "readonly",
+    "toRef": "readonly",
+    "toRefs": "readonly",
+    "unref": "readonly",
+    "isRef": "readonly",
+    "shallowRef": "readonly",
+    "triggerRef": "readonly",
+    "customRef": "readonly",
+    "toRaw": "readonly",
+    "markRaw": "readonly",
+    "effectScope": "readonly",
+    "getCurrentScope": "readonly",
+    "onScopeDispose": "readonly"
+  },
+  "settings": {
+    "jsx-a11y": {
+      "components": {
+        "NuxtLink": "a",
+        "NuxtPage": "div"
+      }
+    }
+  },
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn",
+    "pedantic": "off"
+  },
+  "rules": {
+    "vue/no-arrow-functions-in-watch": "error",
+    "vue/no-lifecycle-after-await": "error",
+    "vue/no-this-in-before-route-enter": "error",
+    "vue/no-export-in-script-setup": "error",
+    "vue/prefer-import-from-vue": "error",
+    "vue/define-emits-declaration": "warn",
+    "vue/define-props-declaration": "warn",
+    "vue/require-typed-ref": "warn",
+    "vue/max-props": [
+      "warn",
+      {
+        "maxProps": 10
+      }
+    ],
+    "typescript/no-explicit-any": "warn",
+    "typescript/no-non-null-assertion": "warn",
+    "typescript/prefer-nullish-coalescing": "warn",
+    "typescript/prefer-optional-chain": "warn",
+    "typescript/consistent-type-imports": "error",
+    "typescript/array-type": [
+      "error",
+      {
+        "default": "array-simple"
+      }
+    ],
+    "typescript/consistent-type-definitions": ["error", "interface"],
+    "typescript/no-import-type-side-effects": "error",
+    "import/no-cycle": "error",
+    "import/no-self-import": "error",
+    "import/no-duplicates": "error",
+    "import/first": "error",
+    "import/newline-after-import": "off",
+    "import/no-default-export": "off",
+    "import/consistent-type-specifier-style": ["error", "prefer-inline"],
+    "unicorn/prefer-node-protocol": "error",
+    "unicorn/prefer-top-level-await": "error",
+    "unicorn/no-array-for-each": "warn",
+    "unicorn/prefer-query-selector": "warn",
+    "unicorn/prefer-modern-dom-apis": "warn",
+    "unicorn/prefer-dom-node-append": "warn",
+    "unicorn/prefer-dom-node-remove": "warn",
+    "unicorn/no-null": "off",
+    "unicorn/prevent-abbreviations": "off",
+    "promise/catch-or-return": "error",
+    "promise/no-return-wrap": "warn",
+    "promise/param-names": "error",
+    "promise/no-nesting": "warn",
+    "eslint/no-console": "warn",
+    "eslint/no-debugger": "error",
+    "eslint/no-unused-vars": [
+      "warn",
+      {
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_",
+        "caughtErrorsIgnorePattern": "^_"
+      }
+    ],
+    "eslint/prefer-const": "error",
+    "eslint/no-var": "error",
+    "eslint/eqeqeq": ["error", "smart"],
+    "eslint/curly": "off",
+    "eslint/no-throw-literal": "error",
+    "node/prefer-global/process": ["error", "always"],
+    "node/no-process-env": "off"
+  },
+  "overrides": [
+    {
+      "files": ["*.vue"],
+      "rules": {
+        "import/no-default-export": "off"
+      }
+    },
+    {
+      "files": ["*.config.{js,ts}", "nuxt.config.{js,ts}"],
+      "rules": {
+        "import/no-default-export": "off",
+        "typescript/no-explicit-any": "off"
+      }
+    },
+    {
+      "files": ["server/**/*.ts"],
+      "rules": {
+        "node/prefer-global/process": "off"
+      }
+    },
+    {
+      "files": ["*.test.{js,ts}", "*.spec.{js,ts}"],
+      "rules": {
+        "typescript/no-explicit-any": "off",
+        "eslint/no-unused-expressions": "off"
+      }
+    }
+  ],
+  "ignorePatterns": [
+    "node_modules",
+    "dist",
+    ".nuxt",
+    ".output",
+    ".nitro",
+    "coverage",
+    "*.min.js"
+  ]
+}
