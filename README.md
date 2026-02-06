@@ -1,79 +1,60 @@
-# Nuxt Minimal Starter
+# Nuxt 4 Boilerplate
 
-Look at the
-[Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to
-learn more.
+Modern Nuxt 4 boilerplate with Tailwind CSS, Oxlint, and Oxfmt.
 
-## Setup
+## Features
 
-Make sure to install dependencies:
+- ⚡ Nuxt 4
+- 🎨 Tailwind CSS
+- 🧹 Oxlint — Rust-based linter
+- 🧼 Oxfmt — formatter with Tailwind class sorting
+- 🧠 TypeScript ready
+- 📦 Vite-powered build system
+- 🚫 No ESLint / No Prettier
+- 🧩 Fully compatible with pnpm
 
-```bash
-# npm
-npm install
+## Requirements
 
-# pnpm
+- Node.js 18+
+- pnpm 8+
+
+## Getting Started
+
+**Install dependencies:**
+
+```
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+**Start the development server:**
 
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
+```
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
+**Build for production:**
 
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
+```
 pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
 ```
+## Lint & Format
 
-Locally preview production build:
+**Run linting:**
 
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
+pnpm build
+```
+**Fix linting issues automatically:**
 
-Check out the
-[deployment documentation](https://nuxt.com/docs/getting-started/deployment) for
-more information.
+```
+pnpm lint:fix
+```
+**Format code:**
+
+```
+pnpm fmt
+```
+**Check formatting without applying changes:**
+
+```
+pnpm fmt:check
+```
